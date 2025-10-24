@@ -1,0 +1,99 @@
+body{
+  background:linear-gradient(to right, #d9a7c7,#fffcdc)
+}
+.To-do-List {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 4rem;
+  color: white;
+}
+
+button {
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+.add-button{
+  background-color: rgb(145, 61, 103);
+}
+.add-button:hover{
+  background-color: rgb(89, 18, 53);
+}
+.Delete-Button{
+  background-color:rgb(83, 110, 161);
+}
+.Delete-Button:hover{
+  background-color:rgb(39, 64, 109);
+}
+.Move-Button{
+  background-color:rgb(209, 121, 121);
+}
+.Move-Button:hover{
+  background-color:rgb(111, 39, 39);
+}
+input[type="text"]{
+  font-size: 1.6rem;
+  padding: 10px;
+  border: 2px solid hsla(0, 0%, 80%, 0.5);
+  border-radius: 5px;
+  color: hsla(0, 0%, 0%, 0.5);
+}
+ol {
+  padding: 0;
+}
+li {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: hsl(0, 0%, 97%);
+  margin-bottom: 10px;
+  border: 3px solid hsla(0, 0%, 85%, 0.75);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+.text{
+    flex: 1;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0%;
+}
+.Delete-button, .Move-button{
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin: 10px;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
